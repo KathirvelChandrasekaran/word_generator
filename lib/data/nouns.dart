@@ -1,3 +1,4 @@
+/// Nouns used for random word generation.
 List<String> nouns = [
   "aardvark",
   "abacus",
