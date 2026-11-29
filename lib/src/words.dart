@@ -5,6 +5,7 @@ import 'package:word_generator/data/names.dart';
 import 'package:word_generator/data/nouns.dart';
 import 'package:word_generator/data/verbs.dart';
 
+/// Generates random words, names, usernames, and utility text.
 class WordGenerator {
   Random? _seededRandom;
 

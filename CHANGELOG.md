@@ -1,3 +1,9 @@
+## 1.0.1
+
+- Added a runnable package example.
+- Improved package metadata and public API documentation.
+- Fixed the README license link.
+
 ## 1.0.0
 
 - Improved password generation logic and expanded password tests.
@@ -66,3 +72,4 @@ Added options to generate verbs and nouns based on given words.
 - Updated README.md with enhanced features and usage examples
 - Fixed pubspec.yaml formatting and added test package dependency
   Methods newly added are `verbsStartingWith`, `verbsEndingWith`, `verbsContaining`, `nounsStartingWith`, `nounsEndingWith` and `nounsContaining`
+
